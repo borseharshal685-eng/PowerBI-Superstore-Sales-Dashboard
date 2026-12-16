@@ -49,3 +49,6 @@ Aspiring Data Analyst
 [LinkedIn](https://linkedin.com/in/harshal-borse1809)
 
 [GitHub](https://github.com/borseharshal685-eng)
+## 📊 Dashboard Preview
+
+![Superstore Power BI Dashboard](Superstore-Dashboard.png)
