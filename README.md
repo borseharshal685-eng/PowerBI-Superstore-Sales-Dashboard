@@ -1,4 +1,7 @@
 # 📊 Superstore Sales & Profit Analysis Dashboard
+## 📊 Dashboard Preview
+
+![Superstore Power BI Dashboard](./Screenshot%202026-12-16%20201727.png)
 
 ## 📌 Project Overview
 This project is an interactive Power BI dashboard
@@ -49,6 +52,4 @@ Aspiring Data Analyst
 [LinkedIn](https://linkedin.com/in/harshal-borse1809)
 
 [GitHub](https://github.com/borseharshal685-eng)
-## 📊 Dashboard Preview
 
-![Superstore Power BI Dashboard](Superstore-Dashboard.png)
